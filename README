@@ -1,0 +1,44 @@
+
+
+# 🛒 Carrito de Compras
+
+Este proyecto es un **carrito de compras interactivo** desarrollado con **JavaScript**, **HTML**, **CSS** y **Bootstrap**. Permite a los usuarios agregar productos al carrito, visualizar el resumen de su compra, completar un formulario de checkout y vaciar el carrito al finalizar.
+
+---
+
+## 🚀 Tecnologías utilizadas
+
+- **HTML5** – estructura semántica
+- **CSS3** – estilos personalizados
+- **Bootstrap 5** – diseño responsive y componentes UI
+- **JavaScript (Vanilla)** – lógica del carrito, manejo de eventos y `localStorage`
+- **SweetAlert2** – alertas visuales y amigables
+
+---
+
+## 📦 Funcionalidades principales
+
+- ✅ Agregar productos al carrito
+- 🛍️ Visualizar productos seleccionados
+- 🧮 Mostrar cantidad total y precio
+- 🧹 Eliminar productos individualmente 
+- 📄 Validar formulario de checkout
+- 🔐 Guardar el carrito en `localStorage` para persistencia
+- 🎉 Mostrar alertas de confirmación con SweetAlert
+
+---
+
+## 📸 Vista 
+
+
+
+📌 Notas
+El carrito se guarda en localStorage, por lo que los productos persisten entre sesiones.
+
+Al enviar el formulario de checkout, se valida que todos los campos estén completos.
+
+Luego del envío, el carrito se vacía automáticamente y se actualiza la vista.
+
+
+🧑‍💻 Autor
+Desarrollado con por Felipe Marchilli
