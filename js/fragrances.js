@@ -12,7 +12,7 @@
     .then(res => res.json())
     .then(data => {
 
-      const contenedor = document.getElementById('productos');
+      const contenedor = document.getElementById('fragrances');
 
    //  fila que contendrá las tarjetas
    const row = document.createElement('div');
